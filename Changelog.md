@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-## [1.1.0] - 2026-12-07
+## [1.1.0] - 2026-10-16
+
+*(app last edited and updated 2026-10-16; published to GitHub on 2026-12-07)*
 
 First release after `v1.0.0`. Supersedes the never-published `1.0.1+1 … 1.0.1+4`
 builds, so every change below has landed on GitHub since the `v1.0.0` tag
