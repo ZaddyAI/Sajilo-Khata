@@ -1,7 +1,7 @@
 class AppConstants {
   static const String appName = 'Sajilo Khata';
   static const String appTagline = 'Smart expense tracking';
-  static const String version = '1.0.16';
+  static const String version = '1.1.0';
   static const String privacyPolicyUrl =
       'https://sajilokhata.gambhirpoudel.com.np/privacy-policy';
   static const String termsOfServiceUrl =
